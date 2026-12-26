@@ -1,0 +1,5 @@
+::1 - - [26/Dec/2026:13:00:56 +0300] "GET / HTTP/1.1" 200 282 "-" "curl/8.18.0"
+::1 - - [26/Dec/2026:13:01:02 +0300] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 190 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+::1 - - [26/Dec/2026:13:01:03 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "http://localhost/?utm_source=chatgpt.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+::1 - - [26/Dec/2026:13:42:26 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [26/Dec/2026:13:42:40 +0300] "HEAD /nonexistent-page HTTP/1.1" 404 0 "-" "curl/8.18.0"
